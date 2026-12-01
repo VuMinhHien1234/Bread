@@ -21,32 +21,32 @@
     "db:backup": "bash scripts/db-backup.sh"
   },
   "dependencies": {
-    "@neondatabase/serverless": "^1.2.0",
+    "@neondatabase/serverless": "^1.2.2",
     "better-auth": "1.7",
     "clsx": "^2.1.1",
-    "drizzle-orm": "^0.45.3",
-    "next": "^16.4.3",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
+    "drizzle-orm": "^0.45.4",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "server-only": "^0.0.1",
-    "tailwind-merge": "^3.7.0",
+    "tailwind-merge": "^3.7.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@electric-sql/pglite": "^0.5.8",
-    "@tailwindcss/postcss": "^4.3.3",
-    "@types/node": "^26.6.4",
-    "@types/react": "^19.3.0",
+    "@electric-sql/pglite": "^0.6.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "drizzle-kit": "^0.31.11",
     "eslint": "^9.39.5",
-    "eslint-config-next": "^16.4.3",
-    "postcss": "^8.5.29",
-    "prettier": "^3.9.9",
+    "eslint-config-next": "^16.4.6",
+    "postcss": "^8.5.34",
+    "prettier": "^3.10.1",
     "tailwindcss": "^4.3.3",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
-    "vitest": "^5.0.3"
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=20.9"
